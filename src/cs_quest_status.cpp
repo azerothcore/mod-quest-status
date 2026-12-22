@@ -1,4 +1,5 @@
 #include "cs_quest_status.h"
+#include "ObjectMgr.h"
 
 void AnnouncePlayer::OnPlayerLogin(Player* player)
 {
